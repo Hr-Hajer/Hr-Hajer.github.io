@@ -44,11 +44,5 @@
   function sel(){var r=document.createRange();r.selectNodeContents(mail);var s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent="Selected, press Ctrl+C"}
   cp.addEventListener("click",function(){try{navigator.clipboard.writeText(mail.textContent.trim()).then(function(){cp.textContent="Copied"},sel)}catch(e){sel()}});
 
-  // CV button: shown only once assets/cv/Hajer_Hrairi_CV.pdf is in the repository
-  var cvs=document.querySelectorAll("[data-cv]");
-  if(cvs.length&&location.protocol.indexOf("http")===0){
-    fetch(cvs[0].getAttribute("href"),{method:"HEAD"}).then(function(r){if(r.ok)cvs.forEach(function(a){a.hidden=false})}).catch(function(){});
-  }
-
   var y=document.getElementById("year");if(y)y.textContent=new Date().getFullYear();
 })();
