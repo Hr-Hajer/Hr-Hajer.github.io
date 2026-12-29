@@ -8,7 +8,6 @@ Personal portfolio of Hajer Hrairi, served by GitHub Pages at https://hr-hajer.g
 - `assets/css/style.css`, `assets/js/main.js`: styles and behaviour.
 - `assets/img/`: screenshots, photos, favicon and social preview image.
 - `assets/creative/`: images and videos for the Creative work gallery.
-- `assets/cv/Hajer_Hrairi_CV.pdf`: CV (not linked from the site).
 
 ## Common updates
 
