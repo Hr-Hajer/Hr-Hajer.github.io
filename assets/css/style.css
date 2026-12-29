@@ -202,3 +202,4 @@ dialog.lb button{border:1px solid var(--line);background:var(--card-solid);color
 .gallery figcaption{color:var(--muted);font-size:15px}
 .row.social{margin-top:22px}
 .row.social .btn{padding:10px 20px;font-size:15px}
+.socials-label{color:var(--text);font-weight:600;margin:26px 0 0}
